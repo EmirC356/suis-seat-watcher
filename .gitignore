@@ -1,0 +1,7 @@
+# your personal settings and runtime files
+config.json
+state.json
+state.tmp
+*.log
+__pycache__/
+*.pyc

@@ -1,0 +1,26 @@
+{
+  "term": "202601",
+  "crns": ["12455"],
+  "interval_seconds": 60,
+  "repeat_while_open_minutes": 5,
+  "ntfy": {
+    "enabled": true,
+    "topic": "pick-a-long-random-topic-name"
+  },
+  "telegram": {
+    "enabled": false,
+    "bot_token": "",
+    "chat_id": ""
+  },
+  "whatsapp": {
+    "enabled": false,
+    "phone": "+90XXXXXXXXXX",
+    "apikey": ""
+  },
+  "email": {
+    "enabled": false,
+    "username": "you@gmail.com",
+    "app_password": "",
+    "to": "you@gmail.com"
+  }
+}
